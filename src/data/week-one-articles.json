@@ -2095,5 +2095,118 @@
     "image": "/images/blog-w06-07-3-featured.webp",
     "width": 640,
     "height": 640
+  },
+  {
+    "site": 6,
+    "category": "Blocked drains",
+    "serviceSlug": "blocked-sinks-showers",
+    "photo": 19,
+    "seoTitle": "North Sydney Office Floor Waste Smell on Mondays",
+    "description": "A North Sydney office floor waste smells after the weekend? Check a dry trap against a shared waste-line problem before choosing drain cleaning.",
+    "imageAlt": "Plumber inspecting a bathroom floor waste and drain",
+    "caption": "The weekend timing is useful evidence when an office floor waste smells on Mondays.",
+    "introduction": "<p>A North Sydney office floor waste that smells on Monday mornings may have lost water from its trap while the premises were closed. If the smell continues after normal use, or several fixtures gurgle or back up, a shared waste or sewer issue needs investigation. Record where the odour is strongest, avoid pouring chemicals into the drain and arrange a drain check if simple water use does not resolve it.</p>",
+    "takeaways": [
+      "A little water in a dry trap may temporarily restore its seal.",
+      "Recurring Monday odours need the cause of trap water loss checked.",
+      "Gurgling or backup at several fixtures points beyond one floor waste.",
+      "Keep a log of timing, cleaning products and affected rooms."
+    ],
+    "faqs": [
+      [
+        "Why does the smell appear after the weekend?",
+        "A little-used floor waste may lose its trap seal while the office is closed."
+      ],
+      [
+        "Can I add water to a dry floor waste?",
+        "If it is an ordinary accessible waste, a small amount may restore the trap seal temporarily."
+      ],
+      [
+        "What if the smell returns every Monday?",
+        "The trap, ventilation or connected line needs checking."
+      ],
+      [
+        "Can cleaning chemicals cause the odour?",
+        "Products can affect smells, so record what was used and when."
+      ],
+      [
+        "Does a smell mean the sewer is blocked?",
+        "No. A dry trap can smell without a blockage."
+      ],
+      [
+        "What if sinks also gurgle?",
+        "That wider pattern warrants investigation of the shared waste line."
+      ],
+      [
+        "Should staff remove the grate?",
+        "Only if it is safe and the grate is designed for simple access."
+      ],
+      [
+        "Can a camera find every odour source?",
+        "No. It can inspect accessible pipe interiors but may not identify a dry trap alone."
+      ],
+      [
+        "Who should arrange office access?",
+        "The manager or strata contact should confirm affected rooms and access permissions."
+      ],
+      [
+        "What records help the plumber?",
+        "The Monday timing, floor plan, affected fixtures and prior drain work."
+      ]
+    ],
+    "body": "<h2 id=\"use-the-weekend-pattern-as-evidence\">Use the weekend pattern as evidence</h2><p>Ask the staff member who opens the office where the smell is strongest and how long it lasts. Does it fade after bathrooms and sinks are used, or persist all day? A floor waste trap normally holds water to block odour from the connected drain. In a little-used room, evaporation or an unusual pressure event may reduce that water. Timing alone does not prove the mechanism, but it helps separate a dry trap from a continuing waste-line problem.</p><h2 id=\"try-one-safe-observation\">Try one safe observation</h2><p>If the floor waste is accessible and there is no backup, a small amount of clean water may restore a dry trap seal. Do not flood the room, pour chemicals into the waste or remove fixed parts. Note whether the odour improves and for how long. If the grate or floor is damaged, leave it alone and arrange an inspection. A smell that returns every week, despite trap water being present, needs more than a repeated Monday pour.</p><h2 id=\"check-for-a-wider-drainage-pattern\">Check for a wider drainage pattern</h2><p>Ask whether a nearby basin, toilet or kitchenette also gurgles, drains slowly or backs up. Several affected fixtures can point toward a shared branch or downstream restriction. A single floor waste with no other symptom may need a local trap, seal or vent check. In an office building, drains can cross tenancy or common-property boundaries, so provide building plans and involve the manager before opening access points. Do not assume the odour source is directly under the strongest smell.</p><h2 id=\"choose-the-right-investigation\">Choose the right investigation</h2><p>A drain specialist can inspect the trap, check accessible connections and decide whether flow testing or camera work is useful. Camera footage helps when a shared line may be damaged or repeatedly blocked, but it cannot replace a basic trap assessment. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licensing guidance</a> covers regulated work. Ask what each proposed test is expected to confirm.</p><h2 id=\"keep-site-and-network-roles-clear\">Keep site and network roles clear</h2><p>Anton’s Plumbing & Gas describes Sydney-wide <a href=\"https://antonsplumbingandgas.com.au/service/drain-camera-inspections/\">drain camera inspections</a> where a hidden shared-line defect is suspected. The Lower North Shore local drain service remains the direct service link for this office. The camera link is relevant only after the trap and fixture pattern justify it. Avoid treating every smell as a reason to jet or reline; clearing a line will not stop a trap from drying out if the underlying cause remains.</p><h2 id=\"document-the-outcome-for-the-manager\">Document the outcome for the manager</h2><p>Record which room and waste were checked, whether trap water was present, and any related fixture symptoms. If work is performed, request the findings, repair scope and a follow-up check after the next closed weekend. For a shared line, keep footage or location notes with building maintenance records. A Monday follow-up is valuable because a drain that smells only after closure may seem normal during a midweek visit.</p>",
+    "conclusion": "The weekend gap is a useful clue, but a dry trap and a shared-line fault call for different work. Track whether normal water use changes the smell and investigate recurring symptoms.",
+    "ctaAnchor": "North Sydney blocked drain service",
+    "ctaTail": "Tell Blocked Drains Lower North Shore when the smell starts and whether other fixtures gurgle or back up.",
+    "check": [
+      "Monday odour log",
+      "Does the smell fade after ordinary water use, and do nearby fixtures show any other symptom?"
+    ],
+    "id": "W07-07-1",
+    "title": "A North Sydney Office Floor Waste Smells on Mondays: Dry Trap or Shared Drain?",
+    "slug": "a-north-sydney-office-floor-waste-smells-on-mondays-dry-trap-or-shared-drain",
+    "date": "2026-12-02",
+    "updatedDate": "2026-12-02",
+    "indexPath": "/blog/",
+    "path": "/blog/a-north-sydney-office-floor-waste-smells-on-mondays-dry-trap-or-shared-drain/",
+    "service": "/services/blocked-sinks-showers",
+    "serviceURL": "/services/blocked-sinks-showers/",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "use-the-weekend-pattern-as-evidence",
+        "label": "Use the weekend pattern as evidence"
+      },
+      {
+        "depth": 2,
+        "id": "try-one-safe-observation",
+        "label": "Try one safe observation"
+      },
+      {
+        "depth": 2,
+        "id": "check-for-a-wider-drainage-pattern",
+        "label": "Check for a wider drainage pattern"
+      },
+      {
+        "depth": 2,
+        "id": "choose-the-right-investigation",
+        "label": "Choose the right investigation"
+      },
+      {
+        "depth": 2,
+        "id": "keep-site-and-network-roles-clear",
+        "label": "Keep site and network roles clear"
+      },
+      {
+        "depth": 2,
+        "id": "document-the-outcome-for-the-manager",
+        "label": "Document the outcome for the manager"
+      }
+    ],
+    "words": 870,
+    "image": "/images/blog-w07-07-1-featured.webp",
+    "width": 960,
+    "height": 1280
   }
 ]
