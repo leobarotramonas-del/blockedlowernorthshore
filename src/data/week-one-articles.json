@@ -2208,5 +2208,118 @@
     "image": "/images/blog-w07-07-1-featured.webp",
     "width": 960,
     "height": 1280
+  },
+  {
+    "site": 6,
+    "category": "Blocked drains",
+    "serviceSlug": "stormwater-drains",
+    "photo": 59,
+    "seoTitle": "Mosman Strata Courtyard Flooding | Drainage Records",
+    "description": "A Mosman strata courtyard floods after light rain? Learn which plans, maintenance records and observations help locate a blocked pit or faulty stormwater route.",
+    "imageAlt": "Stormwater pit and surface drainage installation",
+    "caption": "The pit layout and maintenance history help separate an inlet problem from a downstream restriction.",
+    "introduction": "<p>A Mosman strata courtyard that pools after light rain needs more than a quick sweep of the surface grate. The pit may have silt, the outlet may be restricted, or paving may direct water away from the designed inlet. Ask the strata manager for drainage plans and prior work records while documenting where water first collects. These records can guide a drainer to the right pit and pipe without guesswork.</p>",
+    "takeaways": [
+      "Photograph the first ponding point and each nearby pit.",
+      "Request drainage plans, previous inspections and maintenance dates.",
+      "Keep people away from deep or contaminated floodwater.",
+      "Ask for the defect location and footage if a camera inspection is used."
+    ],
+    "faqs": [
+      [
+        "Why would a courtyard flood after light rain?",
+        "A restricted inlet, downstream pipe or changed surface fall may limit drainage."
+      ],
+      [
+        "Which strata records help most?",
+        "Drainage plans, maintenance logs, previous CCTV footage and repair invoices."
+      ],
+      [
+        "Does a clear grate mean the pipe is clear?",
+        "No. Sediment or roots can restrict the outlet below the grate."
+      ],
+      [
+        "Should residents lift the pit lid?",
+        "No. Leave heavy or unsafe covers to a drainage professional."
+      ],
+      [
+        "Could paving work change the flow?",
+        "Yes. A changed fall or raised edge may redirect surface water."
+      ],
+      [
+        "Is every courtyard drain a stormwater line?",
+        "No. The system should be identified from plans and site inspection."
+      ],
+      [
+        "Who authorises common-area work?",
+        "The strata manager or owners corporation should confirm authority under its process."
+      ],
+      [
+        "When is CCTV useful?",
+        "When the downstream route or recurring restriction needs visual evidence."
+      ],
+      [
+        "Should the pit be cleaned first?",
+        "An inspection can identify safe cleaning and whether the outlet also needs testing."
+      ],
+      [
+        "What proves the repair?",
+        "The inlet and downstream route should pass a controlled flow test without ponding."
+      ]
+    ],
+    "body": "<h2 id=\"record-the-flooding-before-it-disappears\">Record the flooding before it disappears</h2><p>Photograph the water boundary, nearby doors, grates, pits and any overflow route during the next ordinary rain if safe. Note how long the courtyard takes to drain and whether flooding starts at one corner. Do not walk into deep or suspect water to inspect a pit. Water against door thresholds or electrical equipment calls for prompt building management action. A photo taken only after the surface dries can miss the direction of flow.</p><h2 id=\"collect-the-drainage-record-set\">Collect the drainage record set</h2><p>Ask the strata manager for approved drainage plans, as-built drawings if available, pit schedules, previous CCTV reports and maintenance invoices. A prior repair may identify the line and access point even if the plan is incomplete. Note who maintains the courtyard and which areas are common property under the scheme’s records. The drainer can then compare the documented route with what exists on site. Avoid assuming a pipe crosses a neighbouring lot without evidence.</p><h2 id=\"inspect-both-the-inlet-and-the-outlet\">Inspect both the inlet and the outlet</h2><p>A surface grate can look clear while the pit below holds silt or the outlet pipe is restricted. A pit may also be too high relative to surrounding paving after resurfacing. The drainer should inspect safe access points, look for sediment depth and test whether water leaves the pit. If the inlet takes water but the pit rises, attention moves downstream. If water never reaches the pit, surface fall and channel layout deserve assessment.</p><h2 id=\"choose-evidence-before-excavation\">Choose evidence before excavation</h2><p>A <a href=\"https://blockeddrainslowernorthshore.com.au/services/stormwater-drains/\">Mosman stormwater drainage inspection</a> may involve cleaning, controlled flow tests and CCTV when the underground route needs a location. Ask the contractor to mark a confirmed defect before any digging. Anton’s Plumbing & Gas also describes its wider <a href=\"https://antonsplumbingandgas.com.au/\">Sydney stormwater drainage service</a>. The courtyard’s shared ownership and access requirements should be documented in the work scope.</p><h2 id=\"agree-on-the-strata-handover\">Agree on the strata handover</h2><p>The report should state which pit and pipe were inspected, what was found, what was cleaned or repaired and whether a separate paving or waterproofing issue remains. Ask for footage and a marked-up plan when a camera is used. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">licensing guidance</a> covers drainage work. A record that says only “drain cleared” is less useful when the courtyard floods again. Store the findings with the scheme’s maintenance documents.</p><h2 id=\"retest-the-complete-route\">Retest the complete route</h2><p>After cleaning or repair, ask for a controlled flow test from the collection point through the downstream outlet where safe and practical. Watch whether water reaches the pit, leaves it and avoids the doorway. A later rain event provides another check, but do not claim that one dry day proves the problem solved. If flooding persists with a clear underground route, the surface levels or capacity may need a separate design assessment.</p>",
+    "conclusion": "Light-rain flooding needs a record of where water enters and where it stops. Strata plans and maintenance history make the inspection and repair scope more precise.",
+    "ctaAnchor": "Mosman stormwater drains",
+    "ctaTail": "Share the courtyard plan, prior drain reports and flooding photos with Blocked Drains Lower North Shore.",
+    "check": [
+      "Strata records",
+      "Request the drainage plan, maintenance log, CCTV footage and recent paving or pit work details."
+    ],
+    "id": "W07-07-2",
+    "title": "A Mosman Strata Courtyard Floods After Light Rain: Which Drainage Records Help?",
+    "slug": "a-mosman-strata-courtyard-floods-after-light-rain-which-drainage-records-help",
+    "date": "2026-12-04",
+    "updatedDate": "2026-12-04",
+    "indexPath": "/blog/",
+    "path": "/blog/a-mosman-strata-courtyard-floods-after-light-rain-which-drainage-records-help/",
+    "service": "/services/stormwater-drains",
+    "serviceURL": "/services/stormwater-drains/",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "record-the-flooding-before-it-disappears",
+        "label": "Record the flooding before it disappears"
+      },
+      {
+        "depth": 2,
+        "id": "collect-the-drainage-record-set",
+        "label": "Collect the drainage record set"
+      },
+      {
+        "depth": 2,
+        "id": "inspect-both-the-inlet-and-the-outlet",
+        "label": "Inspect both the inlet and the outlet"
+      },
+      {
+        "depth": 2,
+        "id": "choose-evidence-before-excavation",
+        "label": "Choose evidence before excavation"
+      },
+      {
+        "depth": 2,
+        "id": "agree-on-the-strata-handover",
+        "label": "Agree on the strata handover"
+      },
+      {
+        "depth": 2,
+        "id": "retest-the-complete-route",
+        "label": "Retest the complete route"
+      }
+    ],
+    "words": 828,
+    "image": "/images/blog-w07-07-2-featured.webp",
+    "width": 640,
+    "height": 800
   }
 ]
