@@ -2321,5 +2321,118 @@
     "image": "/images/blog-w07-07-2-featured.webp",
     "width": 640,
     "height": 800
+  },
+  {
+    "site": 6,
+    "category": "CCTV drain inspections",
+    "serviceSlug": "cctv-drain-inspections",
+    "photo": 51,
+    "seoTitle": "Artarmon Shared Sewer Leaks | Camera Questions",
+    "description": "An Artarmon shared sewer is clear but still leaks? Learn which camera findings, location records and follow-up tests strata should request.",
+    "imageAlt": "Drain pipe repair at an excavated access point",
+    "caption": "Clear flow and a watertight shared sewer are different findings.",
+    "introduction": "<p>A shared sewer in Artarmon can flow freely yet still leak through a cracked pipe, failed joint or connection. Strata should ask the camera operator to locate the suspected escape point, record what the footage can and cannot prove, and recommend any additional test. A clear camera run establishes that the viewed bore is passable; it does not alone establish that every joint is watertight.</p>",
+    "takeaways": [
+      "Keep the full footage and a measured fault location.",
+      "Ask whether the camera shows a crack, open joint or displaced connection.",
+      "Separate visible internal defects from proof of external leakage.",
+      "Confirm responsibility and access before approving repairs."
+    ],
+    "faqs": [
+      [
+        "Can a clear sewer still leak?",
+        "Yes. Flow capacity and pipe tightness are different conditions."
+      ],
+      [
+        "Can a camera prove every leak?",
+        "No. Some leaks need another test or external evidence."
+      ],
+      [
+        "What should strata request from the operator?",
+        "Footage, access point, distance, defect description and limitations."
+      ],
+      [
+        "Could a joint leak without a blockage?",
+        "Yes. An open or damaged joint may still pass wastewater."
+      ],
+      [
+        "Does damp ground prove the sewer is leaking?",
+        "No. Other water sources need to be excluded."
+      ],
+      [
+        "Who approves access to a shared line?",
+        "The strata manager or authorised owners corporation contact."
+      ],
+      [
+        "Will jetting stop a leak?",
+        "No. Cleaning cannot seal a damaged pipe."
+      ],
+      [
+        "Is relining always possible?",
+        "Suitability depends on shape, connections and defect extent."
+      ],
+      [
+        "What if the defect is near Sydney Water’s pipe?",
+        "Clarify the boundary and responsibility before work."
+      ],
+      [
+        "What records help later?",
+        "Plans, prior blockage reports, footage and repair history."
+      ]
+    ],
+    "body": "<h2 id=\"define-what-clear-means\">Define what clear means</h2><p>Ask the operator whether the camera travelled the full intended section and whether any view was blocked by water, deposits or a bend. A passable pipe can still have cracks or open joints. Note the entry point and the distance to each finding so a future inspection can revisit the same location. A verbal statement that the line is clear answers a flow question; strata also needs an answer about pipe condition and possible leakage.</p><h2 id=\"request-footage-that-can-be-located\">Request footage that can be located</h2><p>The report should show the suspected defect, orientation, measured distance and a surface reference where possible. If a connection appears separated, ask whether it can be viewed from another access point. A still image without context may not show whether the damage is at a branch, main run or public connection. Keep the unedited footage as well as the summary. The <a href=\"https://blockeddrainslowernorthshore.com.au/services/cctv-drain-inspections/\">Artarmon camera inspection service</a> is the direct local path for this evidence.</p><h2 id=\"recognise-the-limits-of-the-camera\">Recognise the limits of the camera</h2><p>CCTV shows the interior of an accessible pipe. It may identify a crack or displaced joint, but it cannot prove the direction or rate of a hidden leak in every case. Ask whether flow isolation, dye testing or another appropriate assessment would help, and what each would establish. Damp ground may come from a water supply or stormwater route instead. A targeted test avoids approving a sewer repair solely because moisture is nearby.</p><h2 id=\"coordinate-the-shared-property-investigation\">Coordinate the shared-property investigation</h2><p>Map which units and fixtures connect to the section, which access points are common property and who can authorise inspection. Record when leaks or odours appear and whether they correlate with fixture use or rain. The manager should provide plans and earlier repair records. A site visit may need access to several areas, so give occupants clear notice through the established strata process. Do not assume the strongest smell or stain sits directly above the defect.</p><h2 id=\"set-the-repair-boundary\">Set the repair boundary</h2><p>If footage or follow-up testing confirms a failed private sewer section, compare a local repair with relining or replacement according to shape, junctions and access. Ask for the fault location, responsibility, affected connections, reinstatement and completion check. <a href=\"https://www.sydneywater.com.au/faults-works/wastewater-blockages.html\">Sydney Water explains that responsibility depends on the fault location</a>. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licence guidance</a> applies to regulated work. Keep the evidence before commissioning destructive access.</p><h2 id=\"close-the-work-order-with-proof\">Close the work order with proof</h2><p>After repair, request footage or testing that addresses the original suspected escape point and confirms that connected branches remain open. Record what was not inspected and whether further monitoring is needed. Keep the report with strata maintenance records so a future manager can understand the decision. Clear flow after work is useful, but the completion check should also address the leak that prompted the job.</p>",
+    "conclusion": "A clear shared sewer can still have a leak. Ask the camera operator for locatable defect evidence and an honest statement of what further test is needed.",
+    "ctaAnchor": "Artarmon CCTV drain inspection",
+    "ctaTail": "Tell Blocked Drains Lower North Shore which areas are damp and who can authorise access.",
+    "check": [
+      "Strata evidence request",
+      "Where is the suspected defect, what does footage prove, and which connections share the line?"
+    ],
+    "id": "W07-07-3",
+    "title": "An Artarmon Shared Sewer Is Clear but Still Leaks: What Should Strata Ask the Camera Operator?",
+    "slug": "an-artarmon-shared-sewer-is-clear-but-still-leaks-what-should-strata-ask-the-camera-operator",
+    "date": "2026-12-07",
+    "updatedDate": "2026-12-07",
+    "indexPath": "/blog/",
+    "path": "/blog/an-artarmon-shared-sewer-is-clear-but-still-leaks-what-should-strata-ask-the-camera-operator/",
+    "service": "/services/cctv-drain-inspections",
+    "serviceURL": "/services/cctv-drain-inspections/",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "define-what-clear-means",
+        "label": "Define what clear means"
+      },
+      {
+        "depth": 2,
+        "id": "request-footage-that-can-be-located",
+        "label": "Request footage that can be located"
+      },
+      {
+        "depth": 2,
+        "id": "recognise-the-limits-of-the-camera",
+        "label": "Recognise the limits of the camera"
+      },
+      {
+        "depth": 2,
+        "id": "coordinate-the-shared-property-investigation",
+        "label": "Coordinate the shared-property investigation"
+      },
+      {
+        "depth": 2,
+        "id": "set-the-repair-boundary",
+        "label": "Set the repair boundary"
+      },
+      {
+        "depth": 2,
+        "id": "close-the-work-order-with-proof",
+        "label": "Close the work order with proof"
+      }
+    ],
+    "words": 797,
+    "image": "/images/blog-w07-07-3-featured.webp",
+    "width": 640,
+    "height": 854
   }
 ]
