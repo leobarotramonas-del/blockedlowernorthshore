@@ -2434,5 +2434,118 @@
     "image": "/images/blog-w07-07-3-featured.webp",
     "width": 640,
     "height": 854
+  },
+  {
+    "site": 6,
+    "category": "Blocked sinks and showers",
+    "serviceSlug": "blocked-sinks-showers",
+    "photo": "blog-content/week-08/wednesday-7-diagram.svg",
+    "seoTitle": "Waverton Floor Waste Backs Up | Facilities Record",
+    "description": "A Waverton commercial floor waste backs up after the weekend? Record timing, affected fixtures and cleaning history before choosing a drainage response.",
+    "imageAlt": "Illustrative decision diagram for commercial floor waste backup",
+    "caption": "Illustration: record the flow path and have a licensed professional confirm the cause.",
+    "introduction": "<p>When a Waverton commercial floor waste backs up after a quiet weekend, close the affected area and record what happened before anyone tries repeated flushing. Note the first water appearance, which nearby fixtures were used and whether the backup contains wastewater. A local trap, shared branch or downstream line can each be involved. A drainage specialist can inspect the route and advise what can safely reopen.</p>",
+    "takeaways": [
+      "Restrict access to the wet area and stop using connected fixtures.",
+      "Record the first use, timing and water source after the weekend.",
+      "Keep cleaning and previous blockage records together.",
+      "Ask for the location and completion test, not just a clear drain."
+    ],
+    "faqs": [
+      [
+        "Why does it back up after a weekend?",
+        "The timing is a clue, but flow and pipe condition need inspection."
+      ],
+      [
+        "Should staff keep using nearby sinks?",
+        "Pause use of fixtures that may feed the affected branch."
+      ],
+      [
+        "Is the water contaminated?",
+        "Treat floor waste backup as potentially contaminated until assessed."
+      ],
+      [
+        "Can cleaning solve it?",
+        "Only if the restriction is found and removed without an underlying defect."
+      ],
+      [
+        "What records matter?",
+        "First use, affected fixtures, previous cleaning and camera reports."
+      ],
+      [
+        "Could another tenancy be involved?",
+        "Yes, if several occupancies share the drainage line."
+      ],
+      [
+        "Should we use chemical drain cleaner?",
+        "No. It may complicate the work and does not locate the fault."
+      ],
+      [
+        "Can the site stay open?",
+        "That depends on the affected area and the facility’s safety procedures."
+      ],
+      [
+        "When is a camera useful?",
+        "When cleaning is complete but the fault location or recurrence remains unclear."
+      ],
+      [
+        "What proves the repair worked?",
+        "Normal flow through relevant fixtures and a documented completion check."
+      ]
+    ],
+    "body": "<h2 id=\"make-the-area-safe-and-preserve-evidence\">Make the area safe and preserve evidence</h2><p>Keep staff and customers away from the wet floor. Stop use of the nearest sinks, toilets or wash-down points until the route is understood. Do not direct wastewater into a stormwater drain or mop it across an occupied area. Photograph the water level, floor waste and surrounding fixtures before cleaning, while following workplace hygiene procedures. Record the time and who first noticed it. This helps the drainage contractor distinguish an active backup from residual water left after an earlier event.</p><h2 id=\"build-a-useful-weekend-timeline\">Build a useful weekend timeline</h2><p>Note when the area was last used on Friday, whether cleaners attended, and which fixture was first used on Monday. Ask whether the backup appeared before any water use or only after a sink, dishwasher or wash-down hose ran. The timing may distinguish a local trap from a shared branch, but it is not proof. Include any earlier incidents and whether the line was recently jetted. A contractor can then compare the pattern with the drainage layout rather than repeating a blind clear.</p><h2 id=\"map-the-connected-fixtures-and-tenancies\">Map the connected fixtures and tenancies</h2><p>A floor waste may collect several fixtures and connect to a line shared across tenancies. Locate accessible inspection openings and obtain any as-built plans from facilities records. Ask neighbouring occupiers whether they had a similar backup, without assuming they caused it. If several areas are affected, the restriction may lie farther downstream. Keep the building manager involved where access or responsibility is shared. A local trap clean cannot resolve a damaged junction in the common line.</p><h2 id=\"request-a-locatable-inspection\">Request a locatable inspection</h2><p>The <a href=\"https://blockeddrainslowernorthshore.com.au/services/blocked-sinks-showers/\">Waverton commercial drainage service</a> can clear the affected line and inspect accessible sections. Ask the contractor to record the entry point, distance to any obstruction, pipe condition and sections not viewed. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licence guidance</a> applies to regulated work. If a Sydney Water connection may be involved, <a href=\"https://www.sydneywater.com.au/faults-works/wastewater-blockages.html\">its blockage guidance</a> explains that the fault location matters for responsibility. Keep footage where a camera is used.</p><h2 id=\"choose-cleaning-or-repair-from-the-finding\">Choose cleaning or repair from the finding</h2><p>Grease, debris or a foreign object may be removable, while roots, an offset joint or a sagging pipe may need a repair plan. Ask whether the restriction was fully removed and whether the camera could reach beyond it. If work may disrupt business, request the proposed isolation, access, timing and reinstatement in writing. A clean floor waste at the end of a visit is not enough if the common branch remains restricted. The scope should state what was checked and what remains outside it.</p><h2 id=\"document-reopening-and-follow-up\">Document reopening and follow-up</h2><p>Before the area reopens, test the relevant fixtures under ordinary flow and confirm the floor waste does not rise. Follow site cleaning and hygiene requirements for affected surfaces. Keep a short incident record with the contractor’s finding, footage, work done and any monitoring recommendation. If the problem recurs after another idle period, compare the timing with this record. That gives the next visit a clear starting point and helps facilities decide whether a permanent repair is justified.</p>",
+    "conclusion": "The weekend timing is useful evidence, not a diagnosis. Record the connected fixtures and inspection finding before deciding whether cleaning or repair is needed.",
+    "ctaAnchor": "Waverton commercial drain inspection",
+    "ctaTail": "Tell Blocked Drains Lower North Shore which fixtures first ran before the floor waste rose.",
+    "check": [
+      "Facilities incident note",
+      "When was the first backup seen, which fixtures ran, and did another tenancy report a problem?"
+    ],
+    "id": "W08-07-2",
+    "title": "A Waverton Commercial Floor Waste Backs Up After the Weekend: What Should Facilities Record?",
+    "slug": "a-waverton-commercial-floor-waste-backs-up-after-the-weekend-what-should-facilities-record",
+    "date": "2026-12-09",
+    "updatedDate": "2026-12-09",
+    "indexPath": "/blog/",
+    "path": "/blog/a-waverton-commercial-floor-waste-backs-up-after-the-weekend-what-should-facilities-record/",
+    "service": "/services/blocked-sinks-showers",
+    "serviceURL": "/services/blocked-sinks-showers/",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "make-the-area-safe-and-preserve-evidence",
+        "label": "Make the area safe and preserve evidence"
+      },
+      {
+        "depth": 2,
+        "id": "build-a-useful-weekend-timeline",
+        "label": "Build a useful weekend timeline"
+      },
+      {
+        "depth": 2,
+        "id": "map-the-connected-fixtures-and-tenancies",
+        "label": "Map the connected fixtures and tenancies"
+      },
+      {
+        "depth": 2,
+        "id": "request-a-locatable-inspection",
+        "label": "Request a locatable inspection"
+      },
+      {
+        "depth": 2,
+        "id": "choose-cleaning-or-repair-from-the-finding",
+        "label": "Choose cleaning or repair from the finding"
+      },
+      {
+        "depth": 2,
+        "id": "document-reopening-and-follow-up",
+        "label": "Document reopening and follow-up"
+      }
+    ],
+    "words": 858,
+    "image": "/images/blog-w08-07-2-featured.webp",
+    "width": 960,
+    "height": 720
   }
 ]
