@@ -2547,5 +2547,112 @@
     "image": "/images/blog-w08-07-2-featured.webp",
     "width": 960,
     "height": 720
+  },
+  {
+    "id": "PS-07",
+    "site": 6,
+    "category": "Drain repairs",
+    "serviceSlug": "drain-repairs",
+    "seoTitle": "What an Open Trench Can Prove About a Drain Repair",
+    "description": "Underground drainage is hard to judge from the finished lawn. These Antons Plumbing & Gas photographs show the stage when a trench is open and a PVC pipe run can be inspected before the area is closed.",
+    "imageAlt": "Open drainage trench with PVC pipe sections and vertical access riser",
+    "caption": "Work archive: the pipe route and access riser while the trench was still open.",
+    "introduction": "<p>Underground drainage is hard to judge from the finished lawn. These Antons Plumbing & Gas photographs show the stage when a trench is open and a PVC pipe run can be inspected before the area is closed.</p>",
+    "takeaways": [
+      "These images show pipe access and fittings before backfill.",
+      "A photo does not identify the original fault or prove testing.",
+      "Ask for the inspection, repair and handover record.",
+      "The right method depends on your own drainage route."
+    ],
+    "faqs": [
+      [
+        "Do these photos show the cause of the blockage?",
+        "No. They show exposed pipework, not the original diagnosis."
+      ],
+      [
+        "Why is the ground open?",
+        "The images show access to underground pipework. The exact reason for opening it is not recorded in the photos."
+      ],
+      [
+        "Is the vertical pipe an inspection point?",
+        "It appears to be an access riser, but its function should be confirmed from the job plan."
+      ],
+      [
+        "Can a camera replace excavation?",
+        "A camera can help inspect an accessible line; whether a repair needs excavation depends on the fault and the site."
+      ],
+      [
+        "Does the photo prove the pipe was tested?",
+        "No. Ask for the relevant test or inspection record."
+      ],
+      [
+        "Is the whole drain shown?",
+        "No. Only the exposed section is visible."
+      ],
+      [
+        "Will the lawn look the same afterwards?",
+        "The supplied images do not show the final reinstatement. Ask for that scope in writing."
+      ],
+      [
+        "What should a repair quote identify?",
+        "The fault location, proposed method, access, affected surfaces and evidence at completion."
+      ],
+      [
+        "Can the same layout work at my property?",
+        "Not necessarily. Pipe route, depth, access and condition vary by property."
+      ],
+      [
+        "What should I photograph before backfill?",
+        "The exposed route, fittings, connections, access points and measured location."
+      ]
+    ],
+    "body": "<h2 id=\"what-the-open-ground-shows\">What the open ground shows</h2><p>The images show a vertical pipe access point, elbows and couplings in an open excavation. They show where the visible fittings sit relative to the trench, but cannot prove which property owned the line or whether the final surface was reinstated. The trench and pipework are the useful evidence here: you can see the route, elbows, couplings and upright riser before the ground covers them. The pictures do not say whether the original problem was a break, a blockage or a planned alteration.</p><figure><img src=\"/images/photo-story-ps-07-pipe.webp\" srcset=\"/images/photo-story-ps-07-pipe-480.webp 480w, /images/photo-story-ps-07-pipe.webp 760w\" sizes=\"(max-width:760px) 90vw, 720px\" width=\"760\" height=\"1013\" alt=\"Close view of PVC pipework and a worker in an open drainage trench\" loading=\"lazy\" decoding=\"async\"><figcaption>Work archive: a closer look at pipe fittings before the ground was closed.</figcaption></figure><h2 id=\"why-the-earlier-inspection-still-matters\">Why the earlier inspection still matters</h2><p>An excavation photograph starts in the middle of the story. Before choosing a repair, the contractor should establish which drain is affected, where the defect lies and what access is possible. A camera recording, measured position or other inspection record may answer those questions. These photos alone cannot. The same care matters whether the pipe serves one home or a shared property.</p><h2 id=\"what-to-record-while-the-pipe-is-visible\">What to record while the pipe is visible</h2><p>A useful work record shows the exposed route, the connection on each side, the location of an access point and any change of direction. Close photographs help the customer see which section was worked on. Wider photographs give context for fences, paving or buildings nearby. For a Lower North Shore shared or confined site, ask where access will be made and what will be recorded before backfill. Measurements and a plan are better than guessing the position from a photograph later.</p><h2 id=\"what-happens-after-the-photo\">What happens after the photo</h2><p>The supplied set stops before the entire repair is covered and handed over. A customer can reasonably ask how the connection was checked, whether the affected fixtures or stormwater inlet were tested, and what surface reinstatement was included. The answer depends on the actual job. Avoid treating a neat new pipe in a trench as proof that every downstream issue is solved.</p><figure><img src=\"/images/photo-story-ps-07-bathroom.webp\" srcset=\"/images/photo-story-ps-07-bathroom-480.webp 480w, /images/photo-story-ps-07-bathroom.webp 760w\" sizes=\"(max-width:760px) 90vw, 720px\" width=\"760\" height=\"1013\" alt=\"Finished tiled bathroom with shower, toilet and vanity\" loading=\"lazy\" decoding=\"async\"><figcaption>Work archive: the visible bathroom finish; concealed work needs its own records.</figcaption></figure><h2 id=\"a-practical-question-for-a-similar-problem\">A practical question for a similar problem</h2><p>If you are seeing repeat backups, pooling or a persistent drain fault, note which fixtures are affected and when it happens. Share any earlier camera footage or repair records. Our <a href=\"/services/drain-repairs/\">drain repair service</a> explains the options for faults that clearing alone cannot solve. You can also read about the broader team at <a href=\"https://antonsplumbingandgas.com.au/\">Antons Plumbing &amp; Gas</a>. The images are examples of work stages, not a diagnosis for your property.</p>",
+    "conclusion": "The open trench makes the pipe layout visible at one important stage. The useful customer story continues through diagnosis, testing and a clear handover.",
+    "ctaAnchor": "drain repairs",
+    "ctaTail": "Tell us what you can see and what has changed at your property.",
+    "check": [
+      "Before the trench is closed",
+      "Can you show the affected section, the connection points and the evidence of the final check?"
+    ],
+    "title": "What an Open Trench Can Prove About a Drain Repair",
+    "slug": "what-an-open-trench-can-prove-about-a-drain-repair",
+    "date": "2026-12-09",
+    "updatedDate": "2026-12-09",
+    "indexPath": "/blog/",
+    "path": "/blog/what-an-open-trench-can-prove-about-a-drain-repair/",
+    "service": "/services/drain-repairs",
+    "serviceURL": "/services/drain-repairs/",
+    "ctaButton": "Call to discuss your job",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "what-the-open-ground-shows",
+        "label": "What the open ground shows"
+      },
+      {
+        "depth": 2,
+        "id": "why-the-earlier-inspection-still-matters",
+        "label": "Why the earlier inspection still matters"
+      },
+      {
+        "depth": 2,
+        "id": "what-to-record-while-the-pipe-is-visible",
+        "label": "What to record while the pipe is visible"
+      },
+      {
+        "depth": 2,
+        "id": "what-happens-after-the-photo",
+        "label": "What happens after the photo"
+      },
+      {
+        "depth": 2,
+        "id": "a-practical-question-for-a-similar-problem",
+        "label": "A practical question for a similar problem"
+      }
+    ],
+    "image": "/images/photo-story-ps-07-trench.webp",
+    "width": 800,
+    "height": 1067,
+    "words": 720
   }
 ]
