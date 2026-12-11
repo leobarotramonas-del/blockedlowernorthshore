@@ -2654,5 +2654,118 @@
     "width": 800,
     "height": 1067,
     "words": 720
+  },
+  {
+    "site": 6,
+    "category": "Tree root blockages",
+    "serviceSlug": "tree-root-blockages",
+    "photo": "blog-content/week-08/friday-7-diagram.svg",
+    "seoTitle": "Neutral Bay Shared Sewer Roots | Before Relining",
+    "description": "Roots enter a Neutral Bay shared sewer junction? Strata should map every branch, inspect the defect and confirm how a liner will keep connections open.",
+    "imageAlt": "Illustrative shared sewer junction and liner checklist",
+    "caption": "Illustration: each branch connection must be identified in the repair scope.",
+    "introduction": "<p>If roots are entering a shared sewer junction in Neutral Bay, strata should not approve relining from a single root photograph. Ask for the camera footage, a measured defect location and a map of every branch that joins the proposed liner. Root clearing may restore flow temporarily, but it does not establish that lining suits the junction. A contractor should explain how each connection will be reopened and checked after the work.</p>",
+    "takeaways": [
+      "Locate the root entry and all shared branch connections.",
+      "Separate temporary clearing from a lasting repair.",
+      "Ask how a liner would preserve each connection.",
+      "Keep strata scope, access and handover records together."
+    ],
+    "faqs": [
+      [
+        "Do roots prove the pipe is broken?",
+        "They suggest an entry path, but footage should show the joint or defect."
+      ],
+      [
+        "Will cutting roots fix the entry point?",
+        "It may restore flow without sealing the opening."
+      ],
+      [
+        "Can a junction be relined?",
+        "It depends on pipe shape, condition, access and branch treatment."
+      ],
+      [
+        "What is a branch connection?",
+        "A smaller drain joining the shared sewer."
+      ],
+      [
+        "Could lining block another unit?",
+        "It can if a branch is not identified and reopened correctly."
+      ],
+      [
+        "Who approves shared-line work?",
+        "The relevant strata decision-maker should confirm ownership and scope."
+      ],
+      [
+        "Should every unit stop using water?",
+        "The contractor should specify any temporary service interruption."
+      ],
+      [
+        "What footage should be retained?",
+        "Before and after runs showing the defect and each branch."
+      ],
+      [
+        "Is excavation always needed?",
+        "No. The inspection determines whether relining or another repair is suitable."
+      ],
+      [
+        "What should the quote list?",
+        "Junctions, branch opening, access, testing and surface reinstatement."
+      ]
+    ],
+    "body": "<h2 id=\"locate-the-entry-point-precisely\">Locate the entry point precisely</h2><p>Request the CCTV video from a named access point with distance marks and a locator position where possible. Roots visible in the pipe do not, by themselves, show which tree they came from or whether the pipe is cracked. Ask the inspector to show the joint or defect that permits entry. A shared line can serve several units, so note the direction of flow and any side branches before a repair length is proposed.</p><h2 id=\"map-every-connection-that-could-be-affected\">Map every connection that could be affected</h2><p>A liner changes the inside of the existing pipe. Any branch entering through the lined section needs to be found and treated so it remains open. Obtain a sketch of the shared run, the unit connections, cleanouts and the proposed liner ends. If a branch cannot be confidently identified, the contractor should state how that uncertainty will be resolved before installation. This is especially important where the downstream camera view is incomplete.</p><h2 id=\"compare-clearing-with-structural-work\">Compare clearing with structural work</h2><p>Root cutting or jetting can restore immediate flow and give the camera a clearer view. It does not necessarily close the entry point. Relining may be suitable when the host pipe retains a workable shape and the junctions can be managed. A collapsed section, poor access or an unsuitable connection can change the method. Ask what inspection finding supports the recommended repair and why a local excavation or replacement was ruled in or out.</p><h2 id=\"set-a-strata-scope-before-works-begin\">Set a strata scope before works begin</h2><p>The <a href=\"https://blockeddrainslowernorthshore.com.au/services/tree-root-blockages/\">Neutral Bay tree-root drain service</a> can help document the obstruction and repair options. Sydney Water’s <a href=\"https://www.sydneywater.com.au/faults-works/wastewater-blockages.html\">wastewater blockage guidance</a> explains that the location affects responsibility. Strata should confirm the shared asset boundary and approval process before work. The quote should identify access from each property, expected water-use interruption and who restores any opened paving or landscaping.</p><h2 id=\"ask-how-branch-openings-will-be-verified\">Ask how branch openings will be verified</h2><p>A proposal should say how each branch will be located after lining, opened where needed and inspected. Do not accept a simple “liner installed” statement as proof that every unit drains. Ask for a post-work camera pass that names the junctions and any connection not fully seen. A controlled flow check from relevant units can complement the footage. Keep the before-and-after record with the strata asset file.</p><h2 id=\"plan-follow-up-without-guessing\">Plan follow-up without guessing</h2><p>If roots reappear later, the stored footage and measured location make it easier to distinguish a failed entry-point repair from a different joint. Keep the scope, product information and any warranty terms actually supplied by the contractor. Avoid claiming that a liner makes the whole shared network root-proof. Only the treated section and documented connections have been assessed by this scope. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">licensing guidance</a> applies to regulated drainage work.</p>",
+    "conclusion": "The decision is about the mapped junction and its branches. Strata should see the defect, repair method and post-work connection evidence.",
+    "ctaAnchor": "Neutral Bay tree-root blockage assessment",
+    "ctaTail": "Tell Lower North Shore Drains how many units share the run and whether CCTV footage is available.",
+    "check": [
+      "Shared junction map",
+      "Which branches enter the proposed repair length, and how will each be checked after work?"
+    ],
+    "id": "W08-07-3",
+    "title": "A Neutral Bay Shared Sewer Junction Has Root Entry: What Should Strata Ask Before Relining?",
+    "slug": "a-neutral-bay-shared-sewer-junction-has-root-entry-what-should-strata-ask-before-relining",
+    "date": "2026-12-11",
+    "updatedDate": "2026-12-11",
+    "indexPath": "/blog/",
+    "path": "/blog/a-neutral-bay-shared-sewer-junction-has-root-entry-what-should-strata-ask-before-relining/",
+    "service": "/services/tree-root-blockages",
+    "serviceURL": "/services/tree-root-blockages/",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "locate-the-entry-point-precisely",
+        "label": "Locate the entry point precisely"
+      },
+      {
+        "depth": 2,
+        "id": "map-every-connection-that-could-be-affected",
+        "label": "Map every connection that could be affected"
+      },
+      {
+        "depth": 2,
+        "id": "compare-clearing-with-structural-work",
+        "label": "Compare clearing with structural work"
+      },
+      {
+        "depth": 2,
+        "id": "set-a-strata-scope-before-works-begin",
+        "label": "Set a strata scope before works begin"
+      },
+      {
+        "depth": 2,
+        "id": "ask-how-branch-openings-will-be-verified",
+        "label": "Ask how branch openings will be verified"
+      },
+      {
+        "depth": 2,
+        "id": "plan-follow-up-without-guessing",
+        "label": "Plan follow-up without guessing"
+      }
+    ],
+    "words": 792,
+    "image": "/images/blog-w08-07-3-featured.webp",
+    "width": 960,
+    "height": 720
   }
 ]
